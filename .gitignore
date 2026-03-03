@@ -1,0 +1,81 @@
+############################
+# GENERAL
+############################
+.DS_Store
+Thumbs.db
+*.log
+*.sqlite3
+*.sqlite3-journal
+
+############################
+# ENV FILES (CRITICAL)
+############################
+.env
+.env.*
+!.env.example
+
+############################
+# NODE / NEXT.JS
+############################
+node_modules/
+.next/
+out/
+dist/
+build/
+coverage/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+############################
+# PYTHON
+############################
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+############################
+# VIRTUAL ENVIRONMENTS
+############################
+venv/
+env/
+ENV/
+.venv/
+
+############################
+# DJANGO
+############################
+db.sqlite3
+media/
+staticfiles/
+*.mo
+*.pot
+
+############################
+# TESTING
+############################
+.pytest_cache/
+coverage.xml
+htmlcov/
+
+############################
+# TYPE CHECKERS / LINT
+############################
+.mypy_cache/
+.pyre/
+.ruff_cache/
+
+############################
+# IDE
+############################
+.vscode/
+.idea/
+
+############################
+# DOCKER (if using)
+############################
+*.pid
+*.seed

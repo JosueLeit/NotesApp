@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+:root {
+  --background: #FAF1E3;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-inria: var(--font-inria-serif);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #FAF1E3;
+    --foreground: #171717;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+@keyframes vw-pulse {
+  0% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.25); opacity: .65; }
+  100% { transform: scale(1); opacity: 1; }
+}
+.vw-pulse {
+  animation: vw-pulse 1.2s infinite ease-in-out;
+}
